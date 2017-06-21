@@ -20,4 +20,3 @@ which, in this case, could look something like this:
 `docker commit 892744370d3a docker_hub_repo_name`
 
 where 'docker_hub_repo_name' is the full name and tag of your docker repository (e.g. in my case it might be something like 'samsammurphy/ee-python3-jupyter-atmcorr-authenticated:v1.0')
-
