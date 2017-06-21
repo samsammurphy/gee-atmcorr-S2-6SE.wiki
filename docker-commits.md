@@ -17,6 +17,10 @@ You can commit the running container to memory,the syntax from the [docs](https:
 
 which, in this case, could look something like this:
 
-`docker commit 892744370d3a docker_hub_repo_name`
+`docker commit 892744370d3a new_repo_name_and_tag`
 
-where 'docker_hub_repo_name' is the full name and tag of your docker repository (e.g. in my case it might be something like 'samsammurphy/ee-python3-jupyter-atmcorr-authenticated:v1.0')
+where 'new_repo_name_and_tag' is the full name and tag of the new docker repository you are going to create with this commit (e.g. in my case it might be something like 'samsammurphy/ee-python3-jupyter-atmcorr-authenticated:v1.0')
+
+in the future you can then run this new (and improved) docker container, e.g.
+
+`docker run -it new_repo_name_and_tag`
